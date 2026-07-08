@@ -20,7 +20,7 @@
     "typescript": "^5.2.2"
   },
   "dependencies": {
-    "hono": "^3.7.2",
+    "hono": "^4.12.25",
     "nanoid": "^4.0.2"
   }
 }
